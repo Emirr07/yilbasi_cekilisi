@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yılbaşı Hediye Çekilişi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #00d4ff, #7b2cbf);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 1px;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            color: #b0b0b0;
+            font-weight: 300;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        /* 3D Flip Card Stileri */
+        .card-wrapper {
+            perspective: 1000px;
+            height: 300px;
+            cursor: pointer;
+        }
+
+        .card {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+
+        .card-wrapper.flipped .card {
+            transform: rotateY(180deg);
+        }
+
+        .card-face {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 15px;
+            font-size: 1.8rem;
+            font-weight: 600;
+            backface-visibility: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .card-wrapper:not(.locked):hover .card-face {
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .card-front {
+            background: linear-gradient(135deg, #00d4ff, #7b2cbf);
+            color: white;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .card-back {
+            background: linear-gradient(135deg, #7b2cbf, #c1121f);
+            color: white;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            transform: rotateY(180deg);
+        }
+
+        .card-wrapper.locked .card-front,
+        .card-wrapper.locked .card-back {
+            opacity: 0.7;
+        }
+
+        .card-wrapper.locked {
+            cursor: not-allowed;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8rem;
+            }
+
+            .header p {
+                font-size: 1rem;
+            }
+
+            .cards-grid {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 20px;
+            }
+
+            .card-face {
+                font-size: 1.3rem;
+                border-radius: 10px;
+            }
+
+            .card-wrapper {
+                height: 220px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header h1 {
+                font-size: 1.5rem;
+            }
+
+            .cards-grid {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 15px;
+            }
+
+            .card-face {
+                font-size: 1rem;
+                border-radius: 8px;
+            }
+
+            .card-wrapper {
+                height: 180px;
+            }
+        }
+
+        .footer {
+            text-align: center;
+            color: #b0b0b0;
+            font-size: 0.9rem;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎁 Yılbaşı Hediye Çekilişi</h1>
+            <p>Kartını tıkla ve kimin hediyesini alacağını öğren</p>
+        </div>
+
+        <div class="cards-grid" id="cardsContainer"></div>
+
+        <div class="footer">
+            <p>✨ İyi şanslar! ✨</p>
+        </div>
+    </div>
+
+    <script>
+        // Katılımcıların isimleri
+        const participants = ['Aydın', 'Burak', 'Demet', 'Deniz', 'Emir', 'MutiCaptain'];
+
+        // Hediye eşleşmeleri (sabit, rastgele ama döngüsel)
+        // Her kişi sonraki kişinin hediyesini alır
+        const giftMapping = {
+            'Aydın': 'Burak',
+            'Burak': 'Demet',
+            'Demet': 'Deniz',
+            'Deniz': 'Emir',
+            'Emir': 'MutiCaptain',
+            'MutiCaptain': 'Aydın'
+        };
+
+        // Global değişken: Bir kart açıldı mı?
+        let cardOpened = false;
+
+        // DOM Elements
+        const cardsContainer = document.getElementById('cardsContainer');
+
+        // Kartları oluştur
+        function createCards() {
+            participants.forEach(name => {
+                // Wrapper div oluştur
+                const cardWrapper = document.createElement('div');
+                cardWrapper.className = 'card-wrapper';
+                cardWrapper.setAttribute('data-name', name);
+
+                // Card div oluştur
+                const card = document.createElement('div');
+                card.className = 'card';
+
+                // Ön yüz (katılımcının ismi)
+                const cardFront = document.createElement('div');
+                cardFront.className = 'card-face card-front';
+                cardFront.textContent = name;
+
+                // Arka yüz (hediye alacağı kişi)
+                const cardBack = document.createElement('div');
+                cardBack.className = 'card-face card-back';
+                cardBack.textContent = giftMapping[name];
+
+                // Yapıyı oluştur
+                card.appendChild(cardFront);
+                card.appendChild(cardBack);
+                cardWrapper.appendChild(card);
+
+                // Tıklama olayını ekle
+                cardWrapper.addEventListener('click', function() {
+                    flipCard(this);
+                });
+
+                cardsContainer.appendChild(cardWrapper);
+            });
+        }
+
+        // Kart flip fonksiyonu
+        function flipCard(cardWrapper) {
+            // Eğer zaten bir kart açıldıysa, yeni kartı açmasını engelle
+            if (cardOpened && !cardWrapper.classList.contains('flipped')) {
+                return;
+            }
+
+            // Eğer kart zaten kilitliyse, işlem yapma
+            if (cardWrapper.classList.contains('locked')) {
+                return;
+            }
+
+            // Flip animasyonunu başlat
+            cardWrapper.classList.toggle('flipped');
+
+            // Eğer flip edildiyse, kartı kilitle ve açılış flagini ayarla
+            if (cardWrapper.classList.contains('flipped')) {
+                cardWrapper.classList.add('locked');
+                cardOpened = true;
+            }
+        }
+
+        // Sayfanın yüklenişinde kartları oluştur
+        createCards();
+    </script>
+</body>
+</html>
