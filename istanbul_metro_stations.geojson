@@ -41,8 +41,10 @@
         "order": 2,
         "functional_code": "M-M04-S-H-I-02",
         "description": "Ayrılık Çeşmesi",
-        "is_transfer": false,
-        "transfer_lines": []
+        "is_transfer": true,
+        "transfer_lines": [
+          "Marmaray"
+        ]
       }
     },
     {
@@ -424,7 +426,9 @@
         "is_transfer": true,
         "transfer_lines": [
           "M1A",
-          "M1B"
+          "M1B",
+          "Marmaray",
+          "T6"
         ]
       }
     },
@@ -489,8 +493,11 @@
         "order": 4,
         "functional_code": "M-M02-S-H-I-04",
         "description": "Şişhane",
-        "is_transfer": false,
-        "transfer_lines": []
+        "is_transfer": true,
+        "transfer_lines": [
+          "F2",
+          "T2"
+        ]
       }
     },
     {
@@ -512,7 +519,8 @@
         "description": "Taksim",
         "is_transfer": true,
         "transfer_lines": [
-          "F1"
+          "F1",
+          "T2"
         ]
       }
     },
@@ -577,8 +585,10 @@
         "order": 8,
         "functional_code": "M-M02-S-H-I-08",
         "description": "Gayrettepe",
-        "is_transfer": false,
-        "transfer_lines": []
+        "is_transfer": true,
+        "transfer_lines": [
+          "M11"
+        ]
       }
     },
     {
@@ -1240,7 +1250,8 @@
         "description": "Zeytinburnu",
         "is_transfer": true,
         "transfer_lines": [
-          "M1A"
+          "M1A",
+          "Metrobüs"
         ]
       }
     },
@@ -1324,8 +1335,10 @@
         "order": 19,
         "functional_code": "M-T01-S-H-I-13",
         "description": "Cevizlibağ-AÖY",
-        "is_transfer": false,
-        "transfer_lines": []
+        "is_transfer": true,
+        "transfer_lines": [
+          "Metrobüs"
+        ]
       }
     },
     {
@@ -1347,6 +1360,7 @@
         "description": "Topkapı",
         "is_transfer": true,
         "transfer_lines": [
+          "Metrobüs",
           "T4"
         ]
       }
@@ -1541,8 +1555,10 @@
         "order": 9,
         "functional_code": "M-T01-S-H-I-23",
         "description": "Çemberlitaş",
-        "is_transfer": false,
-        "transfer_lines": []
+        "is_transfer": true,
+        "transfer_lines": [
+          "T6"
+        ]
       }
     },
     {
@@ -1583,8 +1599,11 @@
         "order": 7,
         "functional_code": "M-T01-S-H-I-25",
         "description": "Gülhane",
-        "is_transfer": false,
-        "transfer_lines": []
+        "is_transfer": true,
+        "transfer_lines": [
+          "Marmaray",
+          "T6"
+        ]
       }
     },
     {
@@ -1604,8 +1623,11 @@
         "order": 6,
         "functional_code": "M-T01-S-H-I-26",
         "description": "Sirkeci",
-        "is_transfer": false,
-        "transfer_lines": []
+        "is_transfer": true,
+        "transfer_lines": [
+          "Marmaray",
+          "T6"
+        ]
       }
     },
     {
@@ -1648,8 +1670,10 @@
         "order": 4,
         "functional_code": "M-T01-S-H-I-28",
         "description": "Karaköy",
-        "is_transfer": false,
-        "transfer_lines": []
+        "is_transfer": true,
+        "transfer_lines": [
+          "F2"
+        ]
       }
     },
     {
@@ -2093,8 +2117,10 @@
         "order": 5,
         "functional_code": "M-T04-S-H-I-18",
         "description": "Şehitlik",
-        "is_transfer": false,
-        "transfer_lines": []
+        "is_transfer": true,
+        "transfer_lines": [
+          "Metrobüs"
+        ]
       }
     },
     {
@@ -2182,6 +2208,7 @@
         "description": "Topkapı",
         "is_transfer": true,
         "transfer_lines": [
+          "Metrobüs",
           "T1"
         ]
       }
@@ -2268,8 +2295,10 @@
         "order": 15,
         "functional_code": "M-M1A-S-H-I-04",
         "description": "Ataköy-Şirinevler",
-        "is_transfer": false,
-        "transfer_lines": []
+        "is_transfer": true,
+        "transfer_lines": [
+          "Metrobüs"
+        ]
       }
     },
     {
@@ -2289,8 +2318,10 @@
         "order": 14,
         "functional_code": "M-M1A-S-H-I-05",
         "description": "Bahçelievler",
-        "is_transfer": false,
-        "transfer_lines": []
+        "is_transfer": true,
+        "transfer_lines": [
+          "Metrobüs"
+        ]
       }
     },
     {
@@ -2312,7 +2343,8 @@
         "description": "Bakırköy-İncirli",
         "is_transfer": true,
         "transfer_lines": [
-          "M3"
+          "M3",
+          "Metrobüs"
         ]
       }
     },
@@ -2335,6 +2367,7 @@
         "description": "Zeytinburnu",
         "is_transfer": true,
         "transfer_lines": [
+          "Metrobüs",
           "T1"
         ]
       }
@@ -2356,8 +2389,10 @@
         "order": 11,
         "functional_code": "M-M1A-S-H-I-08",
         "description": "Merter",
-        "is_transfer": false,
-        "transfer_lines": []
+        "is_transfer": true,
+        "transfer_lines": [
+          "Metrobüs"
+        ]
       }
     },
     {
@@ -2562,7 +2597,9 @@
         "is_transfer": true,
         "transfer_lines": [
           "M1B",
-          "M2"
+          "M2",
+          "Marmaray",
+          "T6"
         ]
       }
     },
@@ -2583,8 +2620,10 @@
         "order": 1,
         "functional_code": "M-M05-S-H-I-01",
         "description": "Üsküdar",
-        "is_transfer": false,
-        "transfer_lines": []
+        "is_transfer": true,
+        "transfer_lines": [
+          "Marmaray"
+        ]
       }
     },
     {
@@ -3051,7 +3090,8 @@
         "description": "Mecidiyeköy",
         "is_transfer": true,
         "transfer_lines": [
-          "M2"
+          "M2",
+          "Metrobüs"
         ]
       }
     },
@@ -3953,7 +3993,8 @@
         "description": "Taksim",
         "is_transfer": true,
         "transfer_lines": [
-          "M2"
+          "M2",
+          "T2"
         ]
       }
     },
@@ -4440,7 +4481,9 @@
         "is_transfer": true,
         "transfer_lines": [
           "M1A",
-          "M2"
+          "M2",
+          "Marmaray",
+          "T6"
         ]
       }
     },
@@ -4929,8 +4972,10 @@
         "order": 1,
         "functional_code": "M-M09-S-H-I-14",
         "description": "Ataköy",
-        "is_transfer": false,
-        "transfer_lines": []
+        "is_transfer": true,
+        "transfer_lines": [
+          "Marmaray"
+        ]
       }
     },
     {
@@ -5204,7 +5249,8 @@
         "description": "İncirli",
         "is_transfer": true,
         "transfer_lines": [
-          "M1A"
+          "M1A",
+          "Metrobüs"
         ]
       }
     },
@@ -5225,8 +5271,10 @@
         "order": 2,
         "functional_code": "M-M03-S-H-I-21",
         "description": "Özgürlük Meydanı",
-        "is_transfer": false,
-        "transfer_lines": []
+        "is_transfer": true,
+        "transfer_lines": [
+          "Marmaray"
+        ]
       }
     },
     {
@@ -5246,6 +5294,2471 @@
         "order": 1,
         "functional_code": "M-M03-S-H-I-22",
         "description": "Bakırköy Sahil",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0107454,
+          41.0670078
+        ]
+      },
+      "properties": {
+        "id": 1001,
+        "name": "Gayrettepe",
+        "line": "M11",
+        "line_id": 21,
+        "order": 1,
+        "functional_code": null,
+        "description": "Gayrettepe",
+        "is_transfer": true,
+        "transfer_lines": [
+          "M2",
+          "Metrobüs"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9766216,
+          41.0801857
+        ]
+      },
+      "properties": {
+        "id": 1002,
+        "name": "Kağıthane",
+        "line": "M11",
+        "line_id": 21,
+        "order": 2,
+        "functional_code": null,
+        "description": "Kağıthane",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9469769,
+          41.1212528
+        ]
+      },
+      "properties": {
+        "id": 1003,
+        "name": "Hasdal",
+        "line": "M11",
+        "line_id": 21,
+        "order": 3,
+        "functional_code": null,
+        "description": "Hasdal",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9103638,
+          41.1591283
+        ]
+      },
+      "properties": {
+        "id": 1004,
+        "name": "Kemerburgaz",
+        "line": "M11",
+        "line_id": 21,
+        "order": 4,
+        "functional_code": null,
+        "description": "Kemerburgaz",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8838343,
+          41.1769737
+        ]
+      },
+      "properties": {
+        "id": 1005,
+        "name": "Göktürk",
+        "line": "M11",
+        "line_id": 21,
+        "order": 5,
+        "functional_code": null,
+        "description": "Göktürk",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8090227,
+          41.2429857
+        ]
+      },
+      "properties": {
+        "id": 1006,
+        "name": "İhsaniye",
+        "line": "M11",
+        "line_id": 21,
+        "order": 6,
+        "functional_code": null,
+        "description": "İhsaniye",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7426028,
+          41.2560325
+        ]
+      },
+      "properties": {
+        "id": 1007,
+        "name": "İstanbul Havalimanı",
+        "line": "M11",
+        "line_id": 21,
+        "order": 7,
+        "functional_code": null,
+        "description": "İstanbul Havalimanı",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7127283,
+          41.2555309
+        ]
+      },
+      "properties": {
+        "id": 1008,
+        "name": "Kargo Terminali",
+        "line": "M11",
+        "line_id": 21,
+        "order": 8,
+        "functional_code": null,
+        "description": "Kargo Terminali",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7156947,
+          41.2070292
+        ]
+      },
+      "properties": {
+        "id": 1009,
+        "name": "Taşoluk",
+        "line": "M11",
+        "line_id": 21,
+        "order": 9,
+        "functional_code": null,
+        "description": "Taşoluk",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.747501,
+          41.1790253
+        ]
+      },
+      "properties": {
+        "id": 1010,
+        "name": "Arnavutköy Hastane",
+        "line": "M11",
+        "line_id": 21,
+        "order": 10,
+        "functional_code": null,
+        "description": "Arnavutköy Hastane",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9847653,
+          41.0364811
+        ]
+      },
+      "properties": {
+        "id": 1101,
+        "name": "Taksim",
+        "line": "T2",
+        "line_id": 22,
+        "order": 1,
+        "functional_code": null,
+        "description": "Taksim",
+        "is_transfer": true,
+        "transfer_lines": [
+          "F1",
+          "M2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9806359,
+          41.0348714
+        ]
+      },
+      "properties": {
+        "id": 1102,
+        "name": "Hüseyin Ağa Camii",
+        "line": "T2",
+        "line_id": 22,
+        "order": 2,
+        "functional_code": null,
+        "description": "Hüseyin Ağa Camii",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9774617,
+          41.0336224
+        ]
+      },
+      "properties": {
+        "id": 1103,
+        "name": "Galatasaray Lisesi",
+        "line": "T2",
+        "line_id": 22,
+        "order": 3,
+        "functional_code": null,
+        "description": "Galatasaray Lisesi",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9760729,
+          41.0316332
+        ]
+      },
+      "properties": {
+        "id": 1104,
+        "name": "Odakule",
+        "line": "T2",
+        "line_id": 22,
+        "order": 4,
+        "functional_code": null,
+        "description": "Odakule",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9747964,
+          41.0288238
+        ]
+      },
+      "properties": {
+        "id": 1105,
+        "name": "Tünel",
+        "line": "T2",
+        "line_id": 22,
+        "order": 5,
+        "functional_code": null,
+        "description": "Tünel",
+        "is_transfer": true,
+        "transfer_lines": [
+          "F2",
+          "M2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9740393,
+          41.0228645
+        ]
+      },
+      "properties": {
+        "id": 1201,
+        "name": "Karaköy",
+        "line": "F2",
+        "line_id": 24,
+        "order": 1,
+        "functional_code": null,
+        "description": "Karaköy",
+        "is_transfer": true,
+        "transfer_lines": [
+          "T1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9739892,
+          41.0283447
+        ]
+      },
+      "properties": {
+        "id": 1202,
+        "name": "Beyoğlu",
+        "line": "F2",
+        "line_id": 24,
+        "order": 2,
+        "functional_code": null,
+        "description": "Beyoğlu",
+        "is_transfer": true,
+        "transfer_lines": [
+          "M2",
+          "T2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.99462,
+          41.10313
+        ]
+      },
+      "properties": {
+        "id": 1301,
+        "name": "Seyrantepe",
+        "line": "F3",
+        "line_id": 25,
+        "order": 1,
+        "functional_code": null,
+        "description": "Seyrantepe",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9882407,
+          41.107559
+        ]
+      },
+      "properties": {
+        "id": 1302,
+        "name": "Vadi İstanbul",
+        "line": "F3",
+        "line_id": 25,
+        "order": 2,
+        "functional_code": null,
+        "description": "Vadi İstanbul",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.977144,
+          41.013606
+        ]
+      },
+      "properties": {
+        "id": 1401,
+        "name": "Sirkeci",
+        "line": "T6",
+        "line_id": 23,
+        "order": 1,
+        "functional_code": null,
+        "description": "Sirkeci",
+        "is_transfer": true,
+        "transfer_lines": [
+          "Marmaray",
+          "T1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.97,
+          41.0075
+        ]
+      },
+      "properties": {
+        "id": 1402,
+        "name": "Cankurturan",
+        "line": "T6",
+        "line_id": 23,
+        "order": 2,
+        "functional_code": null,
+        "description": "Cankurturan",
+        "is_transfer": true,
+        "transfer_lines": [
+          "T1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9629,
+          41.003365
+        ]
+      },
+      "properties": {
+        "id": 1403,
+        "name": "Kumkapı",
+        "line": "T6",
+        "line_id": 23,
+        "order": 3,
+        "functional_code": null,
+        "description": "Kumkapı",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.952401,
+          41.004765
+        ]
+      },
+      "properties": {
+        "id": 1404,
+        "name": "Yenikapı",
+        "line": "T6",
+        "line_id": 23,
+        "order": 4,
+        "functional_code": null,
+        "description": "Yenikapı",
+        "is_transfer": true,
+        "transfer_lines": [
+          "M1A",
+          "M1B",
+          "M2",
+          "Marmaray"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.940253,
+          41.002773
+        ]
+      },
+      "properties": {
+        "id": 1405,
+        "name": "Cerrahpaşa",
+        "line": "T6",
+        "line_id": 23,
+        "order": 5,
+        "functional_code": null,
+        "description": "Cerrahpaşa",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.933177,
+          40.999929
+        ]
+      },
+      "properties": {
+        "id": 1406,
+        "name": "Kocamustafapaşa",
+        "line": "T6",
+        "line_id": 23,
+        "order": 6,
+        "functional_code": null,
+        "description": "Kocamustafapaşa",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.926919,
+          40.993526
+        ]
+      },
+      "properties": {
+        "id": 1407,
+        "name": "Yedikule",
+        "line": "T6",
+        "line_id": 23,
+        "order": 7,
+        "functional_code": null,
+        "description": "Yedikule",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.91689,
+          40.992673
+        ]
+      },
+      "properties": {
+        "id": 1408,
+        "name": "Kazlıçeşme",
+        "line": "T6",
+        "line_id": 23,
+        "order": 8,
+        "functional_code": null,
+        "description": "Kazlıçeşme",
+        "is_transfer": true,
+        "transfer_lines": [
+          "Marmaray"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7664382511562,
+          41.0178427940864
+        ]
+      },
+      "properties": {
+        "id": 1501,
+        "name": "Halkalı",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 1,
+        "functional_code": null,
+        "description": "Halkalı",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7729538518441,
+          40.9885301752163
+        ]
+      },
+      "properties": {
+        "id": 1502,
+        "name": "Küçükçekmece",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 2,
+        "functional_code": null,
+        "description": "Küçükçekmece",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7739502215087,
+          41.0062789769983
+        ]
+      },
+      "properties": {
+        "id": 1503,
+        "name": "Mustafa Kemal",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 3,
+        "functional_code": null,
+        "description": "Mustafa Kemal",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7874770796778,
+          40.9729629167419
+        ]
+      },
+      "properties": {
+        "id": 1504,
+        "name": "Florya",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 4,
+        "functional_code": null,
+        "description": "Florya",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7970462624679,
+          40.9677718222994
+        ]
+      },
+      "properties": {
+        "id": 1505,
+        "name": "Florya Akvaryum",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 5,
+        "functional_code": null,
+        "description": "Florya Akvaryum",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8248828840576,
+          40.9626579916415
+        ]
+      },
+      "properties": {
+        "id": 1506,
+        "name": "Yeşilköy",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 6,
+        "functional_code": null,
+        "description": "Yeşilköy",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8372823708532,
+          40.9654758614525
+        ]
+      },
+      "properties": {
+        "id": 1507,
+        "name": "Yeşilyurt",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 7,
+        "functional_code": null,
+        "description": "Yeşilyurt",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8562250170243,
+          40.9802168588159
+        ]
+      },
+      "properties": {
+        "id": 1508,
+        "name": "Ataköy",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 8,
+        "functional_code": null,
+        "description": "Ataköy",
+        "is_transfer": true,
+        "transfer_lines": [
+          "M9"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8723187722271,
+          40.9802655959296
+        ]
+      },
+      "properties": {
+        "id": 1509,
+        "name": "Bakırköy",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 9,
+        "functional_code": null,
+        "description": "Bakırköy",
+        "is_transfer": true,
+        "transfer_lines": [
+          "M3"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8810507091285,
+          40.9817390460176
+        ]
+      },
+      "properties": {
+        "id": 1510,
+        "name": "Yenimahalle",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 10,
+        "functional_code": null,
+        "description": "Yenimahalle",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9054462645074,
+          40.9858745807536
+        ]
+      },
+      "properties": {
+        "id": 1511,
+        "name": "Zeytinburnu",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 11,
+        "functional_code": null,
+        "description": "Zeytinburnu",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9168834698481,
+          40.992686765903
+        ]
+      },
+      "properties": {
+        "id": 1512,
+        "name": "Kazlıçeşme",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 12,
+        "functional_code": null,
+        "description": "Kazlıçeşme",
+        "is_transfer": true,
+        "transfer_lines": [
+          "T6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9495799493274,
+          41.004779309437
+        ]
+      },
+      "properties": {
+        "id": 1513,
+        "name": "Yenikapı",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 13,
+        "functional_code": null,
+        "description": "Yenikapı",
+        "is_transfer": true,
+        "transfer_lines": [
+          "M1A",
+          "M1B",
+          "M2",
+          "T6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9770540249921,
+          41.013545950893
+        ]
+      },
+      "properties": {
+        "id": 1514,
+        "name": "Sirkeci",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 14,
+        "functional_code": null,
+        "description": "Sirkeci",
+        "is_transfer": true,
+        "transfer_lines": [
+          "T1",
+          "T6"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0137932912137,
+          41.025756685677
+        ]
+      },
+      "properties": {
+        "id": 1515,
+        "name": "Üsküdar",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 15,
+        "functional_code": null,
+        "description": "Üsküdar",
+        "is_transfer": true,
+        "transfer_lines": [
+          "M5"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0301410162619,
+          41.000142555216
+        ]
+      },
+      "properties": {
+        "id": 1516,
+        "name": "Ayrılıkçeşme",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 16,
+        "functional_code": null,
+        "description": "Ayrılıkçeşme",
+        "is_transfer": true,
+        "transfer_lines": [
+          "M4"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0376279458605,
+          40.990902337839
+        ]
+      },
+      "properties": {
+        "id": 1517,
+        "name": "Söğütlüçeşme",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 17,
+        "functional_code": null,
+        "description": "Söğütlüçeşme",
+        "is_transfer": true,
+        "transfer_lines": [
+          "Metrobüs"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0490084626684,
+          40.9786961509793
+        ]
+      },
+      "properties": {
+        "id": 1518,
+        "name": "Feneryolu",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 18,
+        "functional_code": null,
+        "description": "Feneryolu",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0625591735035,
+          40.9791648388466
+        ]
+      },
+      "properties": {
+        "id": 1519,
+        "name": "Göztepe",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 19,
+        "functional_code": null,
+        "description": "Göztepe",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0764726675955,
+          40.9714092751695
+        ]
+      },
+      "properties": {
+        "id": 1520,
+        "name": "Erenköy",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 20,
+        "functional_code": null,
+        "description": "Erenköy",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0844186912134,
+          40.9604752408322
+        ]
+      },
+      "properties": {
+        "id": 1521,
+        "name": "Suadiye",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 21,
+        "functional_code": null,
+        "description": "Suadiye",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0950591485625,
+          40.9538001484529
+        ]
+      },
+      "properties": {
+        "id": 1522,
+        "name": "Bostancı",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 22,
+        "functional_code": null,
+        "description": "Bostancı",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1068216034401,
+          40.9462573975736
+        ]
+      },
+      "properties": {
+        "id": 1523,
+        "name": "Küçükyalı",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 23,
+        "functional_code": null,
+        "description": "Küçükyalı",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1142558579521,
+          40.9378068714961
+        ]
+      },
+      "properties": {
+        "id": 1524,
+        "name": "İdealtepe",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 24,
+        "functional_code": null,
+        "description": "İdealtepe",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1242047148349,
+          40.9268299858791
+        ]
+      },
+      "properties": {
+        "id": 1525,
+        "name": "Süreyya Plajı",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 25,
+        "functional_code": null,
+        "description": "Süreyya Plajı",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1335259970986,
+          40.9206463835831
+        ]
+      },
+      "properties": {
+        "id": 1526,
+        "name": "Maltepe",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 26,
+        "functional_code": null,
+        "description": "Maltepe",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1560454699434,
+          40.9100151224824
+        ]
+      },
+      "properties": {
+        "id": 1527,
+        "name": "Cevizli",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 27,
+        "functional_code": null,
+        "description": "Cevizli",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1694542074836,
+          40.8985880196095
+        ]
+      },
+      "properties": {
+        "id": 1528,
+        "name": "Atalar",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 28,
+        "functional_code": null,
+        "description": "Atalar",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1773527136764,
+          40.8905590782827
+        ]
+      },
+      "properties": {
+        "id": 1529,
+        "name": "Başak",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 29,
+        "functional_code": null,
+        "description": "Başak",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1911901410005,
+          40.8886128831676
+        ]
+      },
+      "properties": {
+        "id": 1530,
+        "name": "Kartal",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 30,
+        "functional_code": null,
+        "description": "Kartal",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2105353314047,
+          40.8845046267267
+        ]
+      },
+      "properties": {
+        "id": 1531,
+        "name": "Yunus",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 31,
+        "functional_code": null,
+        "description": "Yunus",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2316720558041,
+          40.8802067715332
+        ]
+      },
+      "properties": {
+        "id": 1532,
+        "name": "Pendik",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 32,
+        "functional_code": null,
+        "description": "Pendik",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2560336339024,
+          40.8713029434192
+        ]
+      },
+      "properties": {
+        "id": 1533,
+        "name": "Kaynarca",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 33,
+        "functional_code": null,
+        "description": "Kaynarca",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2733636213888,
+          40.8609774863764
+        ]
+      },
+      "properties": {
+        "id": 1534,
+        "name": "Tersane",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 34,
+        "functional_code": null,
+        "description": "Tersane",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2834955974544,
+          40.8568547122426
+        ]
+      },
+      "properties": {
+        "id": 1535,
+        "name": "Güzelyalı",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 35,
+        "functional_code": null,
+        "description": "Güzelyalı",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2931664014893,
+          40.8522885876792
+        ]
+      },
+      "properties": {
+        "id": 1536,
+        "name": "Aydıntepe",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 36,
+        "functional_code": null,
+        "description": "Aydıntepe",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.3000611746553,
+          40.8456508904887
+        ]
+      },
+      "properties": {
+        "id": 1537,
+        "name": "İçmeler",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 37,
+        "functional_code": null,
+        "description": "İçmeler",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.3223601331439,
+          40.8299524360082
+        ]
+      },
+      "properties": {
+        "id": 1538,
+        "name": "Tuzla",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 38,
+        "functional_code": null,
+        "description": "Tuzla",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.3475125745724,
+          40.8104982886506
+        ]
+      },
+      "properties": {
+        "id": 1539,
+        "name": "Çayırova",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 39,
+        "functional_code": null,
+        "description": "Çayırova",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.3639258834218,
+          40.8076260643992
+        ]
+      },
+      "properties": {
+        "id": 1540,
+        "name": "Fatih",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 40,
+        "functional_code": null,
+        "description": "Fatih",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.3800141019468,
+          40.7992722879167
+        ]
+      },
+      "properties": {
+        "id": 1541,
+        "name": "Osmangazi",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 41,
+        "functional_code": null,
+        "description": "Osmangazi",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.3918381727911,
+          40.7914192062897
+        ]
+      },
+      "properties": {
+        "id": 1542,
+        "name": "Darıca",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 42,
+        "functional_code": null,
+        "description": "Darıca",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.4095634828195,
+          40.7842492519915
+        ]
+      },
+      "properties": {
+        "id": 1543,
+        "name": "Gebze",
+        "line": "Marmaray",
+        "line_id": 26,
+        "order": 43,
+        "functional_code": null,
+        "description": "Gebze",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6254741,
+          41.0218176
+        ]
+      },
+      "properties": {
+        "id": 1601,
+        "name": "Beylikdüzü Sondurak",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 1,
+        "functional_code": null,
+        "description": "Beylikdüzü Sondurak",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6311682,
+          41.0194389
+        ]
+      },
+      "properties": {
+        "id": 1602,
+        "name": "Beykent",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 2,
+        "functional_code": null,
+        "description": "Beykent",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6421734,
+          41.0152426
+        ]
+      },
+      "properties": {
+        "id": 1603,
+        "name": "Cumhuriyet Mahallesi",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 3,
+        "functional_code": null,
+        "description": "Cumhuriyet Mahallesi",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6497187,
+          41.0123671
+        ]
+      },
+      "properties": {
+        "id": 1604,
+        "name": "Beylikdüzü Belediye",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 4,
+        "functional_code": null,
+        "description": "Beylikdüzü Belediye",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6570764,
+          41.0096127
+        ]
+      },
+      "properties": {
+        "id": 1605,
+        "name": "Beylikdüzü",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 5,
+        "functional_code": null,
+        "description": "Beylikdüzü",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6659231,
+          41.0064291
+        ]
+      },
+      "properties": {
+        "id": 1606,
+        "name": "Güzelyurt",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 6,
+        "functional_code": null,
+        "description": "Güzelyurt",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6732793,
+          41.0059678
+        ]
+      },
+      "properties": {
+        "id": 1607,
+        "name": "Haramidere",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 7,
+        "functional_code": null,
+        "description": "Haramidere",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6851377,
+          41.0043869
+        ]
+      },
+      "properties": {
+        "id": 1608,
+        "name": "Haramidere Sanayi",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 8,
+        "functional_code": null,
+        "description": "Haramidere Sanayi",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6930006,
+          40.9997701
+        ]
+      },
+      "properties": {
+        "id": 1609,
+        "name": "Saadetdere Mahallesi",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 9,
+        "functional_code": null,
+        "description": "Saadetdere Mahallesi",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7069685,
+          40.994619
+        ]
+      },
+      "properties": {
+        "id": 1610,
+        "name": "Mustafa Kemalpaşa",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 10,
+        "functional_code": null,
+        "description": "Mustafa Kemalpaşa",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7140284,
+          40.9905399
+        ]
+      },
+      "properties": {
+        "id": 1611,
+        "name": "Cihangir - Üniv.mah.",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 11,
+        "functional_code": null,
+        "description": "Cihangir - Üniv.mah.",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7266736,
+          40.9832492
+        ]
+      },
+      "properties": {
+        "id": 1612,
+        "name": "Avcılar Merkez-Üniversite Kampüsü",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 12,
+        "functional_code": null,
+        "description": "Avcılar Merkez-Üniversite Kampüsü",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7327341,
+          40.9796187
+        ]
+      },
+      "properties": {
+        "id": 1613,
+        "name": "Şükrübey",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 13,
+        "functional_code": null,
+        "description": "Şükrübey",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7451939,
+          40.9780868
+        ]
+      },
+      "properties": {
+        "id": 1614,
+        "name": "Büyükşehir Belediyesi Sosyal Tesisleri",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 14,
+        "functional_code": null,
+        "description": "Büyükşehir Belediyesi Sosyal Tesisleri",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7703336,
+          40.9865458
+        ]
+      },
+      "properties": {
+        "id": 1615,
+        "name": "Küçükçekmece",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 15,
+        "functional_code": null,
+        "description": "Küçükçekmece",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7831768,
+          40.9854181
+        ]
+      },
+      "properties": {
+        "id": 1616,
+        "name": "Cennet Mahallesi",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 16,
+        "functional_code": null,
+        "description": "Cennet Mahallesi",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7888737,
+          40.9868707
+        ]
+      },
+      "properties": {
+        "id": 1617,
+        "name": "Florya",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 17,
+        "functional_code": null,
+        "description": "Florya",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7949077,
+          40.9946746
+        ]
+      },
+      "properties": {
+        "id": 1618,
+        "name": "Beşyol",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 18,
+        "functional_code": null,
+        "description": "Beşyol",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7986942,
+          40.99876
+        ]
+      },
+      "properties": {
+        "id": 1619,
+        "name": "Sefaköy",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 19,
+        "functional_code": null,
+        "description": "Sefaköy",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.833693,
+          40.9924576
+        ]
+      },
+      "properties": {
+        "id": 1620,
+        "name": "Yenibosna",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 20,
+        "functional_code": null,
+        "description": "Yenibosna",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8468846,
+          40.9917268
+        ]
+      },
+      "properties": {
+        "id": 1621,
+        "name": "Şirinevler",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 21,
+        "functional_code": null,
+        "description": "Şirinevler",
+        "is_transfer": true,
+        "transfer_lines": [
+          "M1A"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8639067,
+          40.9952169
+        ]
+      },
+      "properties": {
+        "id": 1622,
+        "name": "Bahçelievler",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 22,
+        "functional_code": null,
+        "description": "Bahçelievler",
+        "is_transfer": true,
+        "transfer_lines": [
+          "M1A"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8744136,
+          40.9984283
+        ]
+      },
+      "properties": {
+        "id": 1623,
+        "name": "İncirli",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 23,
+        "functional_code": null,
+        "description": "İncirli",
+        "is_transfer": true,
+        "transfer_lines": [
+          "M1A",
+          "M3"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8913808,
+          41.0036949
+        ]
+      },
+      "properties": {
+        "id": 1624,
+        "name": "Zeytinburnu",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 24,
+        "functional_code": null,
+        "description": "Zeytinburnu",
+        "is_transfer": true,
+        "transfer_lines": [
+          "M1A",
+          "T1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8978876,
+          41.0080164
+        ]
+      },
+      "properties": {
+        "id": 1625,
+        "name": "Merter",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 25,
+        "functional_code": null,
+        "description": "Merter",
+        "is_transfer": true,
+        "transfer_lines": [
+          "M1A"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9117377,
+          41.016979
+        ]
+      },
+      "properties": {
+        "id": 1626,
+        "name": "Cevizlibağ",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 26,
+        "functional_code": null,
+        "description": "Cevizlibağ",
+        "is_transfer": true,
+        "transfer_lines": [
+          "T1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9171833,
+          41.0202697
+        ]
+      },
+      "properties": {
+        "id": 1627,
+        "name": "Topkapı - Şehit Mustafa Cambaz",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 27,
+        "functional_code": null,
+        "description": "Topkapı - Şehit Mustafa Cambaz",
+        "is_transfer": true,
+        "transfer_lines": [
+          "T1",
+          "T4"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9215528,
+          41.024095
+        ]
+      },
+      "properties": {
+        "id": 1628,
+        "name": "Bayrampaşa - Maltepe / Koç Üniversitesi Hastanesi",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 28,
+        "functional_code": null,
+        "description": "Bayrampaşa - Maltepe / Koç Üniversitesi Hastanesi",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.929965,
+          41.0337289
+        ]
+      },
+      "properties": {
+        "id": 1629,
+        "name": "Edirnekapı",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 29,
+        "functional_code": null,
+        "description": "Edirnekapı",
+        "is_transfer": true,
+        "transfer_lines": [
+          "T4"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9384376,
+          41.0395577
+        ]
+      },
+      "properties": {
+        "id": 1630,
+        "name": "Ayvansaray Eyüpsultan",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 30,
+        "functional_code": null,
+        "description": "Ayvansaray Eyüpsultan",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9466187,
+          41.0491205
+        ]
+      },
+      "properties": {
+        "id": 1631,
+        "name": "Halıcıoğlu",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 31,
+        "functional_code": null,
+        "description": "Halıcıoğlu",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9614207,
+          41.0566936
+        ]
+      },
+      "properties": {
+        "id": 1632,
+        "name": "Okmeydanı",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 32,
+        "functional_code": null,
+        "description": "Okmeydanı",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9676634,
+          41.0623327
+        ]
+      },
+      "properties": {
+        "id": 1633,
+        "name": "Darülaceze - Perpa",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 33,
+        "functional_code": null,
+        "description": "Darülaceze - Perpa",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9765993,
+          41.0674685
+        ]
+      },
+      "properties": {
+        "id": 1634,
+        "name": "Okmeydanı Hastane Metrobüs durağı",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 34,
+        "functional_code": null,
+        "description": "Okmeydanı Hastane Metrobüs durağı",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9815307,
+          41.0673726
+        ]
+      },
+      "properties": {
+        "id": 1635,
+        "name": "Çağlayan",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 35,
+        "functional_code": null,
+        "description": "Çağlayan",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9918981,
+          41.0669107
+        ]
+      },
+      "properties": {
+        "id": 1636,
+        "name": "Mecidiyeköy",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 36,
+        "functional_code": null,
+        "description": "Mecidiyeköy",
+        "is_transfer": true,
+        "transfer_lines": [
+          "M7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0129203,
+          41.0659364
+        ]
+      },
+      "properties": {
+        "id": 1637,
+        "name": "Zincirlikuyu",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 37,
+        "functional_code": null,
+        "description": "Zincirlikuyu",
+        "is_transfer": true,
+        "transfer_lines": [
+          "M11"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0378226,
+          40.9920083
+        ]
+      },
+      "properties": {
+        "id": 1638,
+        "name": "Söğütlüçeşme",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 38,
+        "functional_code": null,
+        "description": "Söğütlüçeşme",
+        "is_transfer": true,
+        "transfer_lines": [
+          "Marmaray"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0437178,
+          41.0351033
+        ]
+      },
+      "properties": {
+        "id": 1639,
+        "name": "15 Temmuz Şehitler Köprüsü",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 39,
+        "functional_code": null,
+        "description": "15 Temmuz Şehitler Köprüsü",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0469814,
+          41.03199
+        ]
+      },
+      "properties": {
+        "id": 1640,
+        "name": "Burhaniye",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 40,
+        "functional_code": null,
+        "description": "Burhaniye",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0470126,
+          40.9936123
+        ]
+      },
+      "properties": {
+        "id": 1641,
+        "name": "Fikirtepe",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 41,
+        "functional_code": null,
+        "description": "Fikirtepe",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0489017,
+          41.0212803
+        ]
+      },
+      "properties": {
+        "id": 1642,
+        "name": "Altunizade",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 42,
+        "functional_code": null,
+        "description": "Altunizade",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.056334,
+          40.9986206
+        ]
+      },
+      "properties": {
+        "id": 1643,
+        "name": "Uzunçayır",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 43,
+        "functional_code": null,
+        "description": "Uzunçayır",
+        "is_transfer": false,
+        "transfer_lines": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0575861,
+          41.0144005
+        ]
+      },
+      "properties": {
+        "id": 1644,
+        "name": "Acıbadem",
+        "line": "Metrobüs",
+        "line_id": 27,
+        "order": 44,
+        "functional_code": null,
+        "description": "Acıbadem",
         "is_transfer": false,
         "transfer_lines": []
       }
